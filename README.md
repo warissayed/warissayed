@@ -1,41 +1,56 @@
-[![MasterHead](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)](https://rishavchanda.io)
+<h1 align="center">Hi, I'm Waris Raza Sayed 👋</h1>
+<h3 align="center">Full-Stack Software Engineer — Next.js · NestJS · TypeScript · React Native (Expo) · AWS</h3>
 
-<h1 align="center">Hi 👋, I'm Waris Sayed</h1>
-<h3 align="center">A passionate frontend developer from India Mumbai</h3>
-
-<img
-                align="right"
-                alt="Coding"
-                width="400"
-                src="https://private-user-images.githubusercontent.com/74038190/242390524-0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b.gif"
-              ></img>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=warissayed&label=Profile%20views&color=0e75b6&style=flat" alt="warissayed" /> </p>
-
-<p align="left"> <a href="https://twitter.com/warissayed72" target="blank"><img src="https://img.shields.io/twitter/follow/warissayed72?logo=twitter&style=for-the-badge" alt="warissayed72" /></a> </p>
-
-- 🔭 I’m currently working on [Learning-Next.js, TypeScript](https://warissayed.vercel.app/)
-
-- 🌱 I’m currently learning **React.js,Next.js**
-
-- 👨‍💻 All of my projects are available at [https://warissayed.vercel.app/](https://warissayed.vercel.app/)
-
-- 💬 Ask me about **React,JavaScript**
-
-- 📫 How to reach me **warissayed72@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/warissayed72" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="warissayed72" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/waris sayed" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="waris sayed" height="30" width="40" /></a>
-<a href="https://instagram.com/waris_sayed" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="waris_sayed" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://warissayed.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-warissayed.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/warissayed/"><img src="https://img.shields.io/badge/LinkedIn-warissayed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:warissayed72@gmail.com"><img src="https://img.shields.io/badge/Email-warissayed72@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://twitter.com/warissayed72"><img src="https://img.shields.io/badge/X-@warissayed72-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://appwrite.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" alt="appwrite" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=warissayed&show_icons=true&locale=en&layout=compact" alt="warissayed" /></p>
+### About Me
+- Full-Stack & Mobile Software Engineer based in **Mumbai, India** with **2.5+ years** of experience shipping production web platforms, backend services, and cross-platform iOS/Android mobile apps end-to-end.
+- Currently building scalable TypeScript monorepos (**Next.js**, **NestJS**, **React Native / Expo**, **MongoDB**, **AWS**) at **Next Campus (NextPlatforms)**.
+- Open to **Full-Stack / Frontend / React Native** roles — **Australia & New Zealand** (Remote APAC or Visa-Sponsored), **Global / India Remote**, and **Hybrid (Mumbai / Navi Mumbai)**.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=warissayed&show_icons=true&locale=en" alt="warissayed" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=warissayed&" alt="warissayed" /></p>
+### Selected Production Work *(Private Repositories)*
+- **TrueCare (HealthPort)** — Telemedicine & pharmacy **Turborepo** monorepo (`NestJS` 20+ modules, `Next.js`, `React Native / Expo`, `MongoDB`, `AWS S3/SQS`, `Meilisearch`, `Agora RTC`, `Razorpay`, `Google OAuth / JWT`). Architected the Super Admin Console (RBAC, stakeholder ledger, partial refunds, audit logs), 3 Partner Consoles (Doctor EMR, Diagnostic Lab, Pharmacy fulfilment) backed by a private AWS S3 KYC vault, and shipped Patient & Doctor apps to **iOS TestFlight** & **Google Play Store**.
+- **Skin Soul & You** — Headless **Shopify** e-commerce platform in `Next.js` with `Metaobjects CMS`, `ISR revalidation webhooks`, `GSAP` sliders, multi-category diagnostic quizzes, and an internal Admin Panel for inventory, orders, and payments.
+- **Edunation, Zuma AI & Client Web Platforms** — Delivered 5+ production `Next.js / TypeScript` web applications (`Tiptap CMS`, dynamic SEO/sitemaps, `Auth0`, `i18next` bilingual support).
+- **Hariyali** — Full-stack `Next.js`, `Express.js`, `TypeScript`, and `MongoDB` social platform + `React Native` companion app (OTP/JWT auth, social feed/likes/comments, Cloudinary, Nodemailer, rate limiting, Winston).
+
+---
+
+### Featured Open-Source & Personal Projects
+
+| Project | Stack | Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **XzenBlog** | `TypeScript`, `Next.js`, `Node.js`, `Express`, `MongoDB`, `Socket.io`, `Zustand` | Real-time full-stack blogging platform with JWT auth, author-scoped CRUD, rich text editing, and live comments/likes | [Live Demo](https://xzenblog.vercel.app/) · [Repo](https://github.com/warissayed/Blog-Full-Stack-Blog) |
+| **PulsePlay** | `Node.js`, `Express.js`, `MongoDB`, `JWT` | YouTube-style video streaming & channel platform with auth, avatar/cover uploads, video publishing, and subscriptions | [Repo](https://github.com/warissayed/PulsePlay) |
+| **Namaz App** | `React Native`, `Expo`, `TypeScript` | Cross-platform mobile app with prayer-time scheduling and clean native navigation | [Repo](https://github.com/warissayed/React-Native-Namaz-app) |
+| **Gym Tracker** | `TypeScript`, `React Native / Web` | Structured workout logging and progress tracking application | [Repo](https://github.com/warissayed/Gym-tracker) |
+| **FreshFood** | `Next.js`, `TypeScript`, `Tailwind CSS`, `Shadcn UI`, `Framer Motion` | Modern Shopify-to-Next.js e-commerce storefront rebuild with dynamic product pages | [Live Demo](https://fresh-food-pearl.vercel.app/) · [Repo](https://github.com/warissayed/FreshFood) |
+| **Node.js Production Template** | `Node.js`, `Express.js`, `JavaScript` | Production-ready backend architecture boilerplate with logging, validation, and security middleware | [Repo](https://github.com/warissayed/Node-JS-Production-Template) |
+
+---
+
+### Tech Stack
+
+- **Languages:** `TypeScript` · `JavaScript (ES6+)` · `Python` · `SQL` · `C++` · `HTML5` · `CSS3`
+- **Frontend & Mobile:** `Next.js (App Router, SSR/ISR)` · `React` · `React Native` · `Expo` · `Tailwind CSS` · `Shadcn UI` · `Radix UI` · `Redux Toolkit` · `Zustand` · `React Query` · `Framer Motion` · `GSAP`
+- **Backend & APIs:** `NestJS` · `Node.js` · `Express.js` · `Fastify` · `REST APIs` · `Socket.io` · `Headless Shopify` · `JWT / OAuth 2.0 / RBAC`
+- **Databases & Search:** `MongoDB (Mongoose)` · `PostgreSQL` · `Drizzle ORM` · `Meilisearch`
+- **Cloud, DevOps & Tools:** `AWS (S3, SQS, Secrets Manager)` · `Docker` · `Turborepo` · `EAS (TestFlight / Play Store)` · `Cloudflare` · `Vercel` · `Git / GitHub / GitLab` · `Razorpay` · `Agora RTC`
+
+---
+
+### GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=warissayed&show_icons=true&theme=tokyonight&hide_border=true" alt="Waris Sayed GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=warissayed&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
