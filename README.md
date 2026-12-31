@@ -51,6 +51,9 @@
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=warissayed&show_icons=true&theme=tokyonight&hide_border=true" alt="Waris Sayed GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=warissayed&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=warissayed&theme=tokyonight" alt="Waris Sayed GitHub Stats" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=warissayed&theme=tokyonight" alt="Top Languages" />
+</p>
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com/?user=warissayed&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
